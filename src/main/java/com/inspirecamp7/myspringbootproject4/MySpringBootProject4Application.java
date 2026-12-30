@@ -10,8 +10,8 @@ import org.springframework.context.annotation.Bean;
 @SpringBootApplication
 public class MySpringBootProject4Application {
 
-    public static void main(String[] args) {
-        //SpringApplication.run(MySpringBootProject4Application.class, args);
+	public static void main(String[] args) {
+		//SpringApplication.run(MySpringBootProject4Application.class, args);
         SpringApplication application = new SpringApplication(MySpringBootProject4Application.class);
         //WebApplication Type 설정하기
         application.setWebApplicationType(WebApplicationType.SERVLET);
